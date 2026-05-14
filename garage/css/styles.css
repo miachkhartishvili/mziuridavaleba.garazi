@@ -1,0 +1,72 @@
+body {
+  background: #1a1a1a;
+  color: white;
+  font-family: Arial;
+  margin: 0;
+}
+
+header {
+  background: black;
+  text-align: center;
+  padding: 20px;
+  border-bottom: 3px solid red;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 36px;
+}
+
+header h2 {
+  color: red;
+  font-size: 14px;
+}
+
+main {
+  width: 90%;
+  margin: auto;
+  padding: 20px;
+}
+
+.default-section {
+  background: #111;
+  border: 1px solid #333;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.default-section h2 {
+  border-bottom: 2px solid red;
+  padding-bottom: 10px;
+}
+
+.new-car-form,
+.arena-form {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+input,
+select {
+  flex: 1;
+  background: #222;
+  color: white;
+  border: 1px solid #444;
+  padding: 10px;
+}
+
+button {
+  background: red;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.versus {
+  color: red;
+  font-weight: 900;
+  font-size: 24px;
+  text-align: center;
+}
